@@ -1,8 +1,8 @@
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/profile-banner.svg?v=3" />
-    <source media="(prefers-color-scheme: light)" srcset="assets/profile-banner-light.svg?v=3" />
-    <img src="assets/profile-banner.svg?v=3" alt="Sardor (@qsardor)" width="100%" />
+    <source media="(prefers-color-scheme: dark)" srcset="assets/profile-banner.svg?v=4" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/profile-banner-light.svg?v=4" />
+    <img src="assets/profile-banner.svg?v=4" alt="Sardor (@qsardor)" width="100%" />
   </picture>
 </div>
 
