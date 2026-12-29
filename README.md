@@ -34,6 +34,6 @@ Developer from Uzbekistan building **zero-bloat terminal tools**, **custom Linux
   <img src="https://img.shields.io/badge/JavaScript-23252A?style=flat-square&logo=javascript&logoColor=D99B43" alt="JavaScript" />
   <img src="https://img.shields.io/badge/Linux_Kernel-23252A?style=flat-square&logo=linux&logoColor=4E9A6F" alt="Linux" />
   <img src="https://img.shields.io/badge/Android_Modding-23252A?style=flat-square&logo=android&logoColor=4E9A6F" alt="Android" />
-  <img src="https://img.shields.io/badge/Bash_&_PowerShell-23252A?style=flat-square&logo=gnubash&logoColor=E8E3D9" alt="Shell" />
+  <img src="https://img.shields.io/badge/Bash_%26_PowerShell-23252A?style=flat-square&logo=gnubash&logoColor=E8E3D9" alt="Shell" />
   <img src="https://img.shields.io/badge/GitHub_Actions-23252A?style=flat-square&logo=githubactions&logoColor=D99B43" alt="GitHub Actions" />
 </p>
