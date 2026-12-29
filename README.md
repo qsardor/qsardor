@@ -1,5 +1,9 @@
 <div align="center">
-  <img src="assets/profile-banner.svg" alt="Sardor (@qsardor)" width="100%" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/profile-banner.svg?v=2" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/profile-banner-light.svg?v=2" />
+    <img src="assets/profile-banner.svg?v=2" alt="Sardor (@qsardor)" width="100%" />
+  </picture>
 </div>
 
 <br />
@@ -10,12 +14,13 @@ Developer from Uzbekistan building **zero-bloat terminal tools**, **custom Linux
 
 ### Selected Projects
 
-#### CLI & Developer Tools
+#### CLI & AI Tooling
 | Project | Stack | What it does |
 |---|---|---|
 | **[academia-dl](https://github.com/qsardor/academia-dl)** | `Python` | Fast, stealth research paper downloader, BM25 search engine, and citation generator for Academia.edu |
 | **[pypi-cli](https://github.com/qsardor/pypi-cli)** | `Python` | Machine-first, token-efficient PyPI CLI built for developers and autonomous AI agents |
 | **[tempgmail-cli](https://github.com/qsardor/tempgmail-cli)** | `JavaScript` | Instant temporary `@gmail.com` addresses directly from the terminal — zero dependencies, no API key |
+| **[GoogleColabProjects](https://github.com/qsardor/GoogleColabProjects)** | `Jupyter` | Curated free-tier T4 GPU Google Colab notebooks for audio, image/video restoration, and AI workflows |
 
 #### Linux & Android Kernel Engineering
 | Project | Stack | What it does |
