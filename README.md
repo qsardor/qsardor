@@ -8,7 +8,7 @@
 
 <br />
 
-Hey, I'm **Sardor** — AI's bro, and we love making cool sh#t. :)
+Hey, I'm **S@rdor** — AI's bro, and we love making cool sh#t. :)
 
 In the age of vibe-coding, everyone's busy over-engineering, over-perfecting, and pretending to be Mr. Robot. I'd rather just have fun and build things that actually work — whether it's a tiny terminal tool, a 2 AM Colab experiment, or forcing mainline Linux 7.x onto an old Xiaomi phone just to see if it boots.
 
