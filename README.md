@@ -19,7 +19,7 @@ In the age of vibe-coding, everyone's busy over-engineering, over-perfecting, an
 #### Apps, Terminal & AI Experiments
 | Project | Stack | What's the deal |
 |---|---|---|
-| **[kutubxona.uz](https://github.com/qsardor/kutubxona.uz)** | `Python / JS` | All 6 of Uzbekistan's national libraries, 8,311 audiobooks & 5.2M Scopus papers in one Telegram Mini App + CLI |
+| **[kutubxona.uz](https://github.com/qsardor/kutubxona.uz)** | `Python / JS` | My local libraries have a very hilarious backend, unstable frontend and very outdated system which literally ragebait anyone so I just made my own Library service using their backend. |
 | **[academia-dl](https://github.com/qsardor/academia-dl)** | `Python` | Grabs research papers from Academia.edu without the annoying login walls |
 | **[pypi-cli](https://github.com/qsardor/pypi-cli)** | `Python` | Inspect PyPI packages & audits straight from the terminal — built for humans and AI agents |
 | **[tempgmail-cli](https://github.com/qsardor/tempgmail-cli)** | `JavaScript` | Spin up a temp `@gmail.com` right in your terminal. No browser, no API key |
