@@ -23,7 +23,7 @@ In the age of vibe-coding, everyone's busy over-engineering, over-perfecting, an
 | **[academia-dl](https://github.com/qsardor/academia-dl)** | `Python` | Grabs research papers from Academia.edu without the annoying login walls |
 | **[pypi-cli](https://github.com/qsardor/pypi-cli)** | `Python` | Inspect PyPI packages & audits straight from the terminal — built for humans and AI agents |
 | **[tempgmail-cli](https://github.com/qsardor/tempgmail-cli)** | `JavaScript` | Spin up a temp `@gmail.com` right in your terminal. No browser, no API key |
-| **[GoogleColabProjects](https://github.com/qsardor/GoogleColabProjects)** | `Jupyter` | Not for people — I just made these so I could run HuggingFace projects longer on free T4 GPUs :) |
+| **[GoogleColabProjects](https://github.com/qsardor/GoogleColabProjects)** | `Jupyter` | Made to squeeze more mileage out of HuggingFace projects on Colab's free T4 GPU — nothing more. Got ideas to add? Send 'em. |
 
 #### Breaking & Reviving Old Hardware
 | Project | Stack | What's the deal |
